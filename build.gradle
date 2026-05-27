@@ -1,3 +1,11 @@
-plugins { id 'java-library' }
+plugins {
+    id 'java-library'
+}
+
 group = 'com.google.code.gson'
 version = '2.10.1'
+
+dependencies {
+    // Экспортируем наш скопированный джарник наружу
+    api files('gson-2.10.1.jar')
+}
